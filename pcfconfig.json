@@ -1,0 +1,25 @@
+{
+  "pcfSolution": {
+    "name": "PowerAppMicrosoft",
+    "version": "1.0.0",
+    "publisher": "PowerApps",
+    "namespace": "PowerAppMicrosoft"
+  },
+  "components": [
+    {
+      "name": "ReactViteComponent",
+      "namespace": "PowerAppMicrosoft",
+      "constructor": "ReactViteComponent",
+      "version": "1.0.0",
+      "displayName": "React Vite Component",
+      "description": "React + Vite component for PowerApps",
+      "controlType": "standard",
+      "supportedRuntime": "both"
+    }
+  ],
+  "buildOptions": {
+    "outputPath": "./out",
+    "generateSourceMap": true
+  }
+}
+
